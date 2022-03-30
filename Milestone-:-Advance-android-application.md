@@ -1,6 +1,6 @@
 ## Description
 Improve the basic android application UX and add extra functionalities.
-
+***
 ### Functional requierements
 * The application shall allow the user to start the race.
 * The application shall allow the user to accelerate.
