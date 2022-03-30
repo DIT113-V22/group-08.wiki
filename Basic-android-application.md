@@ -1,5 +1,3 @@
-# Basic android application
-***
 ## Description
 ***
 Create a basic android application to control the car.
