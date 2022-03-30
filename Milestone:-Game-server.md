@@ -1,7 +1,6 @@
-## Introduction 
-***
+## Description
 Server will store the player name with the respective scores and sort them in two leaderboard. 
-
+***
 ### Functional requirements
 ***
 * The server shall measuere the time to complete the race.
