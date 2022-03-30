@@ -7,7 +7,7 @@ This is Group 8 Homepage. To see our README file go to [README](https://github.c
 ***
 ## MILESTONES
 * [Basic android application]()
-* [Emulator modificaiton]
+* [Emulator modificaiton]()
 * [Game server]()
 * [MQTT communication]()
 * [Advance android application]()
