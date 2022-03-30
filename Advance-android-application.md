@@ -1,0 +1,17 @@
+## Introduction
+***
+Improve the basic android application UX and add extra functionalities.
+
+### Functional requierements
+* The application shall allow the user to start the race.
+* The application shall allow the user to accelerate.
+* The application shall allow the user to quit the game. 
+* The application shall allow the user to check the rules of the game.
+* The application shall allow the user to check both leaderboards.
+* The application shall allow the user to choice between two different controlers (joystick and manual controll)
+* The application shall allow the user to view a video stream from the emulator.
+* The application shall allow the user to pause the game.
+
+### Non-Functional requirements
+* The application should allow the user to move the car after no more than one second between consecutive button presses. 
+* The application should be user-friendly for 90% of the users.
