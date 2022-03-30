@@ -1,7 +1,6 @@
-## Introduction
-***
+## Description
 Use Godot game engine to create a wall between the start and the finish zone.
-
+***
 ### Functional requirements
 * The wall shall indicate the start and the finish line.
 
