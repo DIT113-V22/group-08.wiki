@@ -1,5 +1,3 @@
-# Emulator modification
-***
 ## Introduction
 ***
 Use Godot game engine to create a wall between the start and the finish zone.
