@@ -1,5 +1,4 @@
 ## Description
-***
 Create a basic android application to control the car.
 ***
 ### Fuctionial requirements
