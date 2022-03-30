@@ -1,5 +1,4 @@
-## Introduction
-***
+## Description
 Improve the basic android application UX and add extra functionalities.
 
 ### Functional requierements
