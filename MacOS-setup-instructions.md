@@ -1,7 +1,7 @@
 **# Introduction**
 
 On this page, you will find all the necessary resources and information that will enable you to run the Island Rush frontend app and SMCE-gd emulator sketch to experience the mystery if an island adventure. This page would help you to solve all your questions regarding the installation of each and every software needed to start exploring and we will try to reference other relevant libraries and dependencies to expand the resources further.
-**# 1. Install SMCE-gd Emulator ([ItJustWorkTM](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup))**
+**## 1. Install SMCE-gd Emulator ([ItJustWorkTM](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup))**
 
 ## Step 1.1: Get a package Manager
 
