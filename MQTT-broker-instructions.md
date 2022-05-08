@@ -2,7 +2,7 @@ MQTT protocol enables bi-directional communication between the IslandRush emulat
 
 ## How to install Mosquitto broker ([https://mosquitto.org/download/](https://mosquitto.org/download/))
 
-### macOS
+## macOS
 
 **1. Install Homebrew** ([https://brew.sh/](https://brew.sh/)) In your macOS Terminal paste this command
 
@@ -55,7 +55,7 @@ find the line _allow_anonymous_ and set it to _true_:
 
 **5.3 Start Mosquitto broker**
 
-  `mosquitto -c /usr/local/etc/mosquitto/mosquitto.conf`
+    mosquitto -c /usr/local/etc/mosquitto/mosquitto.conf
 
 **6. Optional:** to have a structured overview of MQTT topics install [MQTT explorer](http://mqtt-explorer.com)(**you can definitely work without this**).
 
