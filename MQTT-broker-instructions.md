@@ -6,8 +6,9 @@ MQTT protocol enables bi-directional communication between the IslandRush emulat
 
 **1. Install Homebrew** ([https://brew.sh/](https://brew.sh/)) In your macOS Terminal paste this command
 
-`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-`after installing Homebrew`
+     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+after installing Homebrew
 
 **2. Install Mosquitto broker**
 
