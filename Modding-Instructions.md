@@ -3,6 +3,8 @@ Locate the _Island.zip_ file and paste into the _mods_ folder in your SMCE user 
 ~/Library/Application Support/Godot/app_userdata/SMCE/mods (MAC)
 If you have other files present in the folder you don't need to remove them, just be careful not to overwrite anything important.
 
+Download file vehicle_config.json and paste it int he same folder as your Arduino sketch
+
 Start the emulator and select the Isle/Isle environment from the dropdown menu in the top left corner. You can save the profile and
 have the environment as the default choice.
 
