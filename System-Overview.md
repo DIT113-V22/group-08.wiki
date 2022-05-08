@@ -1,4 +1,3 @@
-***
 IslandRush consists of four components which communicate through Mosquitto Broker on Local Host. The system uses MQTT Protocol and interaction occurs through the means of publishing and subscribing to the Broker.
 
 ## Components:
@@ -16,7 +15,7 @@ For clarity, the System design is separated into two diagrams that show two aspe
 * MQTT Communication to view the Leaderboard
 
 ## MQTT Communication to control the Car
-![image](https://user-images.githubusercontent.com/91395562/167299497-05631db1-fc26-45ff-a449-aab011792b90.png)
+![image](https://user-images.githubusercontent.com/91395562/167301922-1f88ef16-09fb-4330-87c5-134b6ddffba8.png)
 
 ## How does it work?
 App Publishes:
@@ -51,7 +50,7 @@ The app receives Camera stream from SMCE and the Odometer speed of the car which
 
 ***
 ## MQTT Communication to view the Leaderboard
-![image](https://user-images.githubusercontent.com/91395562/167299692-cc881040-1c4c-4c0c-b7a6-899c7c423a8e.png)
+![image](https://user-images.githubusercontent.com/91395562/167301857-1396b062-6cbf-4637-824f-2c654bcfb0cb.png)
 
 ## How does it work?
 App Publishes: 
