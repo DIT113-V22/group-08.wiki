@@ -15,7 +15,7 @@ For clarity, the System design is separated into two diagrams that show two aspe
 * MQTT Communication to view the Leaderboard
 
 ## MQTT Communication to control the Car
-![image](https://user-images.githubusercontent.com/91395562/167301922-1f88ef16-09fb-4330-87c5-134b6ddffba8.png)
+![image](https://user-images.githubusercontent.com/91395562/167311508-b67b6215-79b0-4e35-ad20-999a7bc3624a.png)
 
 ## How does it work?
 App Publishes:
@@ -50,7 +50,7 @@ The app receives Camera stream from SMCE and the Odometer speed of the car which
 
 ***
 ## MQTT Communication to view the Leaderboard
-![image](https://user-images.githubusercontent.com/91395562/167301857-1396b062-6cbf-4637-824f-2c654bcfb0cb.png)
+![image](https://user-images.githubusercontent.com/91395562/167311565-8cf56666-7cf1-46fb-a255-a1c9f6dbb50d.png)
 
 ## How does it work?
 App Publishes: 
