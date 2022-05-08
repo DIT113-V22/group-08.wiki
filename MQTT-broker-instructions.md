@@ -6,19 +6,19 @@ MQTT protocol enables bi-directional communication between the IslandRush emulat
 
 **1. Install Homebrew** ([https://brew.sh/](https://brew.sh/)) In your macOS Terminal paste this command
 
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-after installing Homebrew
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+`after installing Homebrew`
 
 **2. Install Mosquitto broker**
 
 and paste this command to your macOS terminal
 
-brew install mosquitto
+`brew install mosquitto`
 the install script finishes with the guides on how to get started.
 
 **3. Run the following command**
 
-ln -sfv /usr/local/opt/mosquitto/*.plist ~/Library/LaunchAgents
+`ln -sfv /usr/local/opt/mosquitto/*.plist ~/Library/LaunchAgents`
 
 **4. To restart and save**, run the command:
 
@@ -26,11 +26,11 @@ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mosquitto.plist
 To test the installation and ensure the server is running successfully: 
 Open a new command window and start a listener.
 
-mosquitto_sub -t topic/state
+`mosquitto_sub -t topic/state`
 
 In another window, send a message to the listener.
 
-mosquitto_pub -t topic/state -m "I am installed successfully!"
+`mosquitto_pub -t topic/state -m "I am installed successfully!"`
 
 **5. Finally:**
 
@@ -48,11 +48,11 @@ max_connections 99
 
 **5.2 Stop Mosquitto broker**
 
-     brew services stop mosquito
+    ` brew services stop mosquito`
 
 **5.3 Start Mosquitto broker**
 
-  mosquitto -c /usr/local/etc/mosquitto/mosquitto.conf
+  `mosquitto -c /usr/local/etc/mosquitto/mosquitto.conf`
 
 **6. Optional:** to have a structured overview of MQTT topics install [MQTT explorer](http://mqtt-explorer.com)(**you can definitely work without this**).
 
