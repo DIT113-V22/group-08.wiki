@@ -10,4 +10,4 @@ have the environment as the default choice.
 
 Enjoy!
 
-Assets Credits: Wii Sport for _Wuhu Island_ 3D model with textures
+Assets Credits: [Nelib!](https://sketchfab.com/Nelib) _Wuhu Island_ 3D model with textures
