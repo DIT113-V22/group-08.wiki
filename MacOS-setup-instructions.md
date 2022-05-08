@@ -35,7 +35,7 @@ Once done, go to SMCE-gd emulator's releases page, and download the latest .dmg 
 
 ## 2. Get terrain mod and car model
 
-All the instructions on Modding can be found here
+[All the instructions on Modding](https://github.com/DIT113-V22/group-08/wiki/Modding-Instructions)
 
 ## 3. Install IslandRush Front End App
 
