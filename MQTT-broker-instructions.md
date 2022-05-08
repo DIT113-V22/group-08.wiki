@@ -13,7 +13,8 @@ MQTT protocol enables bi-directional communication between the IslandRush emulat
 
 and paste this command to your macOS terminal
 
-`brew install mosquitto`
+brew install mosquitto
+
 the install script finishes with the guides on how to get started.
 
 **3. Run the following command**
@@ -36,19 +37,20 @@ In another window, send a message to the listener.
 
 **5.1 Go to the following directory:**
 
-/usr/local/etc/mosquitto/mosquitto.conf
+_/usr/local/etc/mosquitto/mosquitto.conf_
+
 Rename original mosquito.conf into mosquito.conf.bak
 Prepare a new mosquitto.conf
 find the line _allow_anonymous_ and set it to _true_:
 
- allow_anonymous = true
+ `allow_anonymous = true`
  
  this allows you to create a server with any user name. 
 max_connections 99
 
 **5.2 Stop Mosquitto broker**
 
-    ` brew services stop mosquito`
+    brew services stop mosquito
 
 **5.3 Start Mosquitto broker**
 
@@ -58,9 +60,10 @@ max_connections 99
 
 ## Windows
 
-> You can install mosquitto broker from their website ([https://mosquitto.org/download/](https://mosquitto.org/download/)) or click on the latest releases for direct download
+ You can install mosquitto broker from their website ([https://mosquitto.org/download/](https://mosquitto.org/download/)) or click on the latest releases for direct download
 
-> * [mosquitto-2.0.10-install-windows-x64.exe](https://mosquitto.org/files/binary/win64/mosquitto-2.0.10-install-windows-x64.exe)
-> * [mosquitto-2.0.10-install-windows-x32.exe](https://mosquitto.org/files/binary/win32/mosquitto-2.0.10-install-windows-x86.exe)
+* [mosquitto-2.0.10-install-windows-x64.exe](https://mosquitto.org/files/binary/win64/mosquitto-2.0.10-install-windows-x64.exe)
+
+* [mosquitto-2.0.10-install-windows-x32.exe](https://mosquitto.org/files/binary/win32/mosquitto-2.0.10-install-windows-x86.exe)
 
 ## How to configure Mosquitto broker
