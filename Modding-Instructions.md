@@ -8,3 +8,4 @@ have the environment as the default choice.
 
 Enjoy!
 
+Assets Credits: Wii Sport for _Wuhu Island_ 3D model with textures
