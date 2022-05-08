@@ -34,12 +34,12 @@ mosquitto_pub -t topic/state -m "I am installed successfully!"
 
 **5. Finally:**
 
- ## 5.1 Go to the following directory:
+**5.1 Go to the following directory:**
 
 /usr/local/etc/mosquitto/mosquitto.conf
 Rename original mosquito.conf into mosquito.conf.bak
 Prepare a new mosquitto.conf
-find the line allow_anonymous and set it to true:
+find the line _allow_anonymous_ and set it to _true_:
 
  allow_anonymous = true
  
@@ -58,9 +58,9 @@ max_connections 99
 
 ## Windows
 
-You can install mosquitto broker from their website ([https://mosquitto.org/download/](https://mosquitto.org/download/)) or click on the latest releases for direct download
+> You can install mosquitto broker from their website ([https://mosquitto.org/download/](https://mosquitto.org/download/)) or click on the latest releases for direct download
 
-* [mosquitto-2.0.10-install-windows-x64.exe](https://mosquitto.org/files/binary/win64/mosquitto-2.0.10-install-windows-x64.exe)
-* [mosquitto-2.0.10-install-windows-x32.exe](https://mosquitto.org/files/binary/win32/mosquitto-2.0.10-install-windows-x86.exe)
+> * [mosquitto-2.0.10-install-windows-x64.exe](https://mosquitto.org/files/binary/win64/mosquitto-2.0.10-install-windows-x64.exe)
+> * [mosquitto-2.0.10-install-windows-x32.exe](https://mosquitto.org/files/binary/win32/mosquitto-2.0.10-install-windows-x86.exe)
 
 ## How to configure Mosquitto broker
