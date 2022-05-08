@@ -44,13 +44,13 @@ Prepare a new mosquitto.conf
 find the line _allow_anonymous_ and set it to _true_:
 
  `allow_anonymous = true`
- 
+
  this allows you to create a server with any user name. 
-max_connections 99
+ `max_connections 99`
 
 **5.2 Stop Mosquitto broker**
 
-    brew services stop mosquito
+    brew services stop mosquitto
 
 **5.3 Start Mosquitto broker**
 
