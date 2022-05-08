@@ -59,5 +59,5 @@ List of Servers and brokers at [https://mqtt.org/software/](https://mqtt.org/sof
 
 We have used and tested with a local installation of the open-source [Mosquitto Broker](https://www.mosquitto.org).
 
-Instructions to install Mosquitto broker in macOS
+[Instructions to install Mosquitto Broker on MacOS](https://github.com/DIT113-V22/group-08/wiki/Instructions-to-install-Mosquitto-broker-in-macOS)
 
