@@ -6,7 +6,7 @@ MQTT protocol enables bi-directional communication between the IslandRush emulat
 
 **1. Install Homebrew** ([https://brew.sh/](https://brew.sh/)) In your macOS Terminal paste this command
 
-     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 after installing Homebrew
 
@@ -14,25 +14,27 @@ after installing Homebrew
 
 and paste this command to your macOS terminal
 
-brew install mosquitto
+    brew install mosquitto
 
 the install script finishes with the guides on how to get started.
 
 **3. Run the following command**
 
-`ln -sfv /usr/local/opt/mosquitto/*.plist ~/Library/LaunchAgents`
+    ln -sfv /usr/local/opt/mosquitto/*.plist ~/Library/LaunchAgents
 
 **4. To restart and save**, run the command:
 
-launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mosquitto.plist
+    launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mosquitto.plist
+
 To test the installation and ensure the server is running successfully: 
+
 Open a new command window and start a listener.
 
-`mosquitto_sub -t topic/state`
+    mosquitto_sub -t topic/state
 
 In another window, send a message to the listener.
 
-`mosquitto_pub -t topic/state -m "I am installed successfully!"`
+    mosquitto_pub -t topic/state -m "I am installed successfully!"
 
 **5. Finally:**
 
@@ -44,10 +46,11 @@ Rename original mosquito.conf into mosquito.conf.bak
 Prepare a new mosquitto.conf
 find the line _allow_anonymous_ and set it to _true_:
 
- `allow_anonymous = true`
+    allow_anonymous = true
 
- this allows you to create a server with any user name. 
- `max_connections 99`
+this allows you to create a server with any user name. 
+
+    max_connections 99
 
 **5.2 Stop Mosquitto broker**
 
@@ -63,8 +66,8 @@ find the line _allow_anonymous_ and set it to _true_:
 
  You can install mosquitto broker from their website ([https://mosquitto.org/download/](https://mosquitto.org/download/)) or click on the latest releases for direct download
 
-* [mosquitto-2.0.10-install-windows-x64.exe](https://mosquitto.org/files/binary/win64/mosquitto-2.0.10-install-windows-x64.exe)
+[mosquitto-2.0.10-install-windows-x64.exe](https://mosquitto.org/files/binary/win64/mosquitto-2.0.10-install-windows-x64.exe)
 
-* [mosquitto-2.0.10-install-windows-x32.exe](https://mosquitto.org/files/binary/win32/mosquitto-2.0.10-install-windows-x86.exe)
+[mosquitto-2.0.10-install-windows-x32.exe](https://mosquitto.org/files/binary/win32/mosquitto-2.0.10-install-windows-x86.exe)
 
 ## How to configure Mosquitto broker
