@@ -1,5 +1,5 @@
 ***
-# Welcome to GRace wiki 
+# Welcome to IslandRush wiki 
 ***
 ## Introduction
 This is Group 8 Homepage. To see our README file go to [README](https://github.com/DIT113-V22/group-08)
