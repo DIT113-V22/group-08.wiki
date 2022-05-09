@@ -31,7 +31,7 @@ Note: The software is no longer available for macOS Catalina or earlier. So you 
 
 ### Step 1.4: Install SMCE-Godot
 
-Once done, go to SMCE-gd emulator's releases page, and download the latest .dmg installer. Run it, disregarding the security warning, and drag and drop the SMCE-Godot app into the Applications folder.
+Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest .dmg installer. Run it, disregarding the security warning, and drag and drop the SMCE-Godot app into the Applications folder.
 
 ## 2. Get terrain mod and car model
 
