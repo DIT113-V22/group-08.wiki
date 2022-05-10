@@ -4,7 +4,7 @@
        +  [Windows setup instructions](https://github.com/DIT113-V22/group-08/wiki/Windows)
        +  [MQTT Broker](https://github.com/DIT113-V22/group-08/wiki/MQTT-broker-instructions)
        +  [Modding instructions](https://github.com/DIT113-V22/group-08/wiki/Modding-Instructions)
-*   [System Architecture](https://github.com/DIT113-V22/group-08/wiki/System-Overview)
+*   [System Architecture](https://github.com/DIT113-V22/group-08/wiki/System-Architecture)
 *   [Milestones](https://github.com/DIT113-V22/group-08/wiki#milestones)
        +  [Advanced Android Application](https://github.com/DIT113-V22/group-08/wiki/Milestone-:-Advance-android-application)
        +  [Basic Android Application](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Basic-android-application)
