@@ -1,10 +1,8 @@
-For this to work well you need to make sure you hav the last release of the SMCE-Godot. Go to SMCE-gd emulator's releases page,
+For this to work well you need to make sure you hav the last release of the SMCE-Godot. Go to SMCE-gd emulator's releases page.
 
 Locate the _Island.zip_ file in the _Mod/mods_ folder and paste into the _mods_ folder in your SMCE user data folder. This can be found at:
 %APPDATA%\Godot\app_userdata\SMCE\mods (PC)
-
 ~/Library/Application Support/Godot/app_userdata/SMCE/mods (MAC)
-
 If you have other files present in the folder you don't need to remove them, just be careful not to overwrite anything important.
 
 Get folders _smartcar_ and _finsh_line_ and paste them as they are in the main location where Arduino folders are created on your computer. Replace _smartcar_ folder if prompted as this version contains vehicle configuration as well.
