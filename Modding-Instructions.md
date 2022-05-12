@@ -1,4 +1,5 @@
-For this to work well you need to make sure you hav the last release of the SMCE-Godot. Go to the [releases page](https://github.com/ItJustWorksTM/smce-gd/releases) and choose the right option for your system. If unsure check the setup instructions.
+For this to work well you need to make sure you hav the last release of the SMCE-Godot. Go to the [releases page](https://github.com/ItJustWorksTM/smce-gd/releases) and choose the right option for your system. If unsure check the [setup instructions](https://github.com/DIT113-V22/group-08/wiki/Windows).
+
 Now you're good to go
 
 Locate the _Island.zip_ file in the _Mod/mods_ folder and paste into the _mods_ folder in your SMCE user data folder. This can be found at:
