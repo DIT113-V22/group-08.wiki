@@ -49,5 +49,5 @@ List of Servers and brokers at [https://mqtt.org/software/](https://mqtt.org/sof
 
 We have used and tested with a local installation of the open-source [Mosquitto Broker](https://www.mosquitto.org).
 
-[Instructions to install Mosquitto Broker on Windoes](https://github.com/DIT113-V22/group-08/wiki/Instructions-to-install-Mosquitto-broker-in-windows)
+[Instructions to install Mosquitto Broker on Windows](https://github.com/DIT113-V22/group-08/wiki/MQTT-broker-instructions)
 
