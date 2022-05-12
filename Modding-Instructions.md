@@ -6,7 +6,7 @@ Locate the _Island.zip_ file in the _Mod/mods_ folder and paste into the _mods_ 
 ~/Library/Application Support/Godot/app_userdata/SMCE/mods (MAC)
 If you have other files present in the folder you don't need to remove them, just be careful not to overwrite anything important.
 
-Get folders _smartcar_ and _finsh_line_ and paste them as they are in the main location where Arduino folders are created on your computer. Replace _smartcar_ folder if prompted as this version contains vehicle configuration as well.
+Get folders _smartcar_ and _finsh_line_ from the Arduino module and paste them as they are in the main location where Arduino folders are created on your computer. Replace _smartcar_ folder if prompted as this version contains vehicle configuration as well.
 
 Start the emulator and select the Isle/Isle environment from the dropdown menu in the top left corner. Add the two vehicles by clicking the + sign located under the drop down menu you clicked before. Assign the two sketches, compile them and press _Start_. 
 You can save the profile and have the environment as the default choice.
