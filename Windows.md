@@ -29,7 +29,7 @@ Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWor
 
 ## 2. Install IslandRush Front End App
 
-To install the latest version of the IslandRush app, go on our Releases page. From here click the latest release and then download the latest .exe installer file. Then to install, double click the file. Windows will then display the standard warning message, choose More Info and then click Run Anyway. The App is then installed in the User directory. Now to run the App, just double-click the Smart Rover icon.
+To install the latest version of the IslandRush app, go on our Releases page. From here click the latest release and then download the latest .exe installer file. Then to install, double click the file. Windows will then display the standard warning message, choose More Info and then click Run Anyway. The App is then installed in the User directory. Now to run the App, just double-click the IslandRush icon.
 
 ## 3. Get Arduino Sketch Folers
 
@@ -49,5 +49,5 @@ List of Servers and brokers at [https://mqtt.org/software/](https://mqtt.org/sof
 
 We have used and tested with a local installation of the open-source [Mosquitto Broker](https://www.mosquitto.org).
 
-[Instructions to install Mosquitto Broker on MacOS](https://github.com/DIT113-V22/group-08/wiki/Instructions-to-install-Mosquitto-broker-in-macOS)
+[Instructions to install Mosquitto Broker on Windoes](https://github.com/DIT113-V22/group-08/wiki/Instructions-to-install-Mosquitto-broker-in-windows)
 
