@@ -15,5 +15,4 @@ Enjoy!
 
 Assets Credits: 
 * [Nelib!](https://sketchfab.com/Nelib) _Wuhu Island_ 3D model with textures
-
 * [porgy](https://sketchfab.com/porgy) _Pusheen_ 3d model with textures
