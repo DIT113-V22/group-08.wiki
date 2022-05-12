@@ -1,3 +1,5 @@
+For this to work well you need to make sure you hav the last release of the SMCE-Godot. Go to SMCE-gd emulator's releases page,
+
 Locate the _Island.zip_ file in the _Mod/mods_ folder and paste into the _mods_ folder in your SMCE user data folder. This can be found at:
 %APPDATA%\Godot\app_userdata\SMCE\mods (PC)
 
