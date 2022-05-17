@@ -2,6 +2,7 @@
 Improve the basic android application UX and add extra functionalities.
 ***
 ### Functional requierements
+* The app shall have a animation introduction. 
 * The application shall allow the user to start the race.
 * The application shall allow the user to accelerate.
 * The application shall allow the user to quit the game. 
@@ -13,6 +14,8 @@ Improve the basic android application UX and add extra functionalities.
 * The apllication shall allow the user to change the speed of the car.
 * The application shall allow the user to know what is the actual speed of the car.
 * The application shall allow the user to see the set up speed of the car. 
+* The application shall have a race timer.
+
 
 ### Non-Functional requirements
 * The application should allow the user to move the car after no more than three second between consecutive button presses. 
