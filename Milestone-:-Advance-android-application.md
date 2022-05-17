@@ -10,7 +10,10 @@ Improve the basic android application UX and add extra functionalities.
 * The application shall allow the user to choice between two different controlers (joystick and manual controll)
 * The application shall allow the user to view a video stream from the emulator.
 * The application shall allow the user to pause the game.
+* The apllication shall allow the user to change the speed of the car.
+* The application shall allow the user to know what is the actual speed of the car.
+* The application shall allow the user to see the set up speed of the car. 
 
 ### Non-Functional requirements
-* The application should allow the user to move the car after no more than one second between consecutive button presses. 
+* The application should allow the user to move the car after no more than three second between consecutive button presses. 
 * The application should be user-friendly for 90% of the users.
