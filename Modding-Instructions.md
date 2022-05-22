@@ -15,6 +15,6 @@ You can save the profile and have the environment as the default choice.
 Enjoy!
 
 Assets Credits: 
-* [Nelib!](https://sketchfab.com/Nelib) _Wuhu Island_ 3D model with textures
+* [Nelib!](https://sketchfab.com/Nelib) _Wuhu Island_ 3D model 
 * [porgy](https://sketchfab.com/porgy) _Pusheen_ 3d model with textures
 * [Lillya](https://sketchfab.com/Lillya) _Bubble Monkey_ 3d model with materials
