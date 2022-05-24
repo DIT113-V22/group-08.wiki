@@ -2,8 +2,8 @@ IslandRush currently consists of three components which communicates through Mos
 
 ## Components:
 * IslandRush App
-* SmartCar Sketch(integrated in SMCE)
-* Finish-Line Sketch(integrated in SMCE)
+* SmartCar Sketch (integrated in SMCE)
+* Finish-Line Sketch (integrated in SMCE)
 
 
 ## Connecting Interface: 
@@ -12,78 +12,33 @@ IslandRush currently consists of three components which communicates through Mos
 ## Design
 
 ### System Overview
-![image](https://user-images.githubusercontent.com/91395562/167540595-130d5d76-0b58-43e0-b49b-2ea8c59734af.png)
 
-![image](https://user-images.githubusercontent.com/91395562/167541568-7ab96e7e-542f-4f26-9244-2c24bbe422b5.png)
+![image](https://user-images.githubusercontent.com/91395562/170117168-38bb8330-cdb9-4f63-9207-d5e69586391b.png)
 
-For clarity, the System design can be broken-down into two diagrams that show two aspects of communication that occurs.
+![image](https://user-images.githubusercontent.com/91395562/170123349-4aa88ede-7eca-400d-8c26-636bdeda88f8.png)
+
+## The System Design in greater detail and clarity:
+
 * MQTT Communication to control the Car
-* MQTT Communication to view the Leaderboard
 
-## MQTT Communication to control the Car
-![image](https://user-images.githubusercontent.com/91395562/167541071-0c5ffb45-73e2-4b17-a6ea-e090c98fa28c.png)
+![image](https://user-images.githubusercontent.com/91395562/170125018-16b72b0e-d253-4307-a121-1bde8e452e18.png)
 
-## How does it work?
-App Publishes:
-* Direction of Car
-* Speed of Car
+## How does communication work?
 
-App Subscription:
-* Camera Stream of Car
-* Odometer Speed and Distance
+Using the Control Pad sends message from 1-4 indicating different directions of the car which are executed in SMCE upon receival:
+* 1 = Forward
+* 2 = Right
+* 3 = Reverse
+* 4 = Left
 
-Sketch Publishes:
-* Camera Stream of the Car
-* Odometer Distance and average Speed
+On the other hand, the joystick supports the capability of manipulating the car beyond just four directions. It lets the player to control the car freely  in 360 degree.
 
-Sketch Subscriptions:
-* Direction of the car
-* Speed of the car
+The app also publishes message for speed. This allows the car to accelerate or decelerate by 10 m/s each time the message is received on broker and sync it with our speedometer.
 
-The app publishes message from 1-10 which indicate different directions of the car which are executed in SMCE upon receival:
-* 1 = UP
-* 2 = UP-RIGHT
-* 3 = Right
-* 4 = DOWN-RIGHT
-* 5 = DOWN
-* 6 = DOWN-LEFT
-* 7 = LEFT
-* 8 = UP-LEFT
+The below image illustrates our finish line sketch which is a dummy car that marks the end of our race.
+![image](https://user-images.githubusercontent.com/91395562/170126869-a91ab1b3-bb4e-4707-a54a-48b71ee17966.png)
 
-On the other hand, the app also publishes message for speed. This allows the car to accelerate or decelerate by 10 m/s each time the message is received on broker.
-
-The app receives Camera stream from SMCE and the Odometer speed of the car which are shown to the end-user while playing the game.
-
-***
-## MQTT Communication to view the Leaderboard
-![image](https://user-images.githubusercontent.com/91395562/167541240-cea35110-40a7-49e4-8250-73778b836e82.png)
-
-## How does it work?
-App Publishes: 
-* The name of the player to the server
-* The time of the race
-
-App Subscriptions:
-* Finish Line message once the car reaches the finish line
-* Odometer Speed 
-* Player names, time and average speed for top 5 players
-
-Godot Publishes:
-* Message to indicate the end of Race
-
-Sketch Publishes:
-* Odometer Speed
-
-Game-Server publishes:
-* Name, Time and average speed for top 5 players
-
-Game-Server Subscriptions:
-* Player name and Score from app 
-* Odometer speed of the car 
-
-Once the car reaches the finish line, GODOT sends a message to the app to indicate the end of the race. Following the event, the app publishes the player's name, and time to the server. The server receives the data from the app and the average speed of the player from the sketch. Then, the server processes and renews the Leaderboard accordingly and sends back the top 5 players to the app.
-
-
+Once our Smart-Car reaches the finish-line sketch, it publishes a message to the app to indicate the end of the race. Following the event, the running timer is stopped and the player gets a congratulation message. Lastly, the player will be able to see whether he earned a spot on the Leaderboard.
 
  
  
