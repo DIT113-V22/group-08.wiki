@@ -1,10 +1,10 @@
-IslandRush consists of four components which communicate through Mosquitto Broker on Local Host. The system uses MQTT Protocol and interaction occurs through the means of publishing and subscribing to the Broker.
+IslandRush currently consists of three components which communicates through Mosquitto Broker on Local Host. The system uses MQTT Protocol and interaction occurs through the means of publishing and subscribing to the Broker.
 
 ## Components:
 * IslandRush App
 * SmartCar Sketch(integrated in SMCE)
-* GameServer
-* GODOT Engine
+* Finish-Line Sketch(integrated in SMCE)
+
 
 ## Connecting Interface: 
 * Mosquitto Broker
