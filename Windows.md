@@ -33,13 +33,13 @@ To install the latest version of the IslandRush app, go on our Releases page. Fr
 
 ## 3. Get Arduino Sketch Folers
 
-To get the latest version of the IslanRush sketch to run on the SMCE-gd, please visit our Releases page. Arduino sketch will be listed as one of the release assets and named like "IslandRush_vx.x.x-sketch.zip" with reference to the current release version. After you download and save the zip file into your computer, please extract it so that you have the "IslandRush/IslandRush.ino" structure intact.
+To get the latest version of the IslanRush sketch to run on the SMCE-gd, please visit our [Releases](https://github.com/DIT113-V22/group-08/releases) page. Arduino sketch will be listed as one of the release assets and named like "IslandRush_vx.x.x-sketch.zip" with reference to the current release version. After you download and save the zip file into your computer, please extract it so that you have the "IslandRush/IslandRush.ino" structure intact.
 
 From the SMCE-gd emulator, you can navigate the above folder you have extracted and select ino sketch file to compile. That's it.
 
 ## 4. Install MQTT
 
-MQTT protocol enables bi-directional communication between the SmartRover emulator and the Frontend app so that you can receive telemetry data and camera stream and send driving commands from the control pad or console terminal. For the best performance, it is recommended to install a local MQTT broker on your computer and configure both the emulator and the frontend to connect to "localhost". 
+MQTT protocol enables bi-directional communication between the IslandRush emulator and the Frontend app so that you can receive telemetry data and camera stream and send driving commands from the control pad or console terminal. For the best performance, it is recommended to install a local MQTT broker on your computer and configure both the emulator and the frontend to connect to "localhost". 
 
 ### Option 1. Install or choose an online MQTT broker
 
