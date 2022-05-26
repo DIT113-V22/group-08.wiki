@@ -39,7 +39,7 @@ Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWor
 
 ## 3. Install IslandRush Front End App
 
-To install the latest version of the IslandRush app, go on our Releases page, and download the latest .dmg. Then open it disregarding the Gatekeeper warning, finally, drag and drop the IslandRush app into the Applications folder. If your mac still does not allow you to open the app, check the guides to safely open apps on Mac .
+To install the latest version of the IslandRush app, go on our [Releases](https://github.com/DIT113-V22/group-08/releases) page, and download the latest .dmg. Then open it disregarding the Gatekeeper warning, finally, drag and drop the IslandRush app into the Applications folder. If your mac still does not allow you to open the app, check the guides to safely open apps on Mac .
 
 ## 4. Get Arduino Sketch File
 
