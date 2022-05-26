@@ -49,7 +49,7 @@ From the SMCE-gd emulator, you can navigate the above folder you have extracted 
 
 ## 5. Install MQTT
 
-MQTT protocol enables bi-directional communication between the SmartRover emulator and the Frontend app so that you can receive telemetry data and camera stream and send driving commands from the control pad or console terminal. For the best performance, it is recommended to install a local MQTT broker on your computer and configure both the emulator and the frontend to connect to "localhost". 
+MQTT protocol enables bi-directional communication between the IslandRush emulator and the Frontend app so that you can receive telemetry data and camera stream and send driving commands from the control pad or console terminal. For the best performance, it is recommended to install a local MQTT broker on your computer and configure both the emulator and the frontend to connect to "localhost". 
 
 ### Option 1. Install or choose an online MQTT broker
 
