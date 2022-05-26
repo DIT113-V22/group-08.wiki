@@ -6,6 +6,7 @@
        +  [Modding instructions](https://github.com/DIT113-V22/group-08/wiki/Modding-Instructions)
        +  [Create a Virtual Device](https://github.com/DIT113-V22/group-08/wiki/Virtual-Device)
 *   [System Architecture](https://github.com/DIT113-V22/group-08/wiki/System-Architecture)
+       +  [IslandRush Class Diagram](https://github.com/DIT113-V22/group-08/wiki/IslandRush-Class-Diagram)
 *   [Milestones](https://github.com/DIT113-V22/group-08/wiki#milestones)
        +  [Advanced Android Application](https://github.com/DIT113-V22/group-08/wiki/Milestone-:-Advance-android-application)
        +  [Basic Android Application](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Basic-android-application)
