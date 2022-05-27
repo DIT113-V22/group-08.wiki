@@ -1,5 +1,7 @@
 ## Description
 Modify the game environment to accommodate race conditions.
+
+Go to the Milestone:  [Emulator](https://github.com/DIT113-V22/group-08/milestone/4)
 ***
 ### Functional requirements
 *  The emulator should have a start and a finish line for the race.
