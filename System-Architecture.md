@@ -41,7 +41,7 @@ Using the Control Pad on our app publishes messages from 1-4 indicating differen
 
 On the other hand, the joystick supports the capability of manipulating the car beyond just four directions. It lets the player to control the car freely  in 360 degree. 
 
-The app also publishes message for speed upon clicking speed-control buttons. This allows the car to accelerate or decelerate each time the message is received on broker and sync it with our speedometer. The Arduino car has a max speed that can be changes by changing the procentage of the speed that is why the speedometer shows a speed between 0-100, representing the precentage of the speed of the car. Every time the speed buttons are pressed the speed changes increasing or decreasing with a value of 10.
+The app also publishes message for speed upon clicking speed-control buttons. This allows the car to accelerate or decelerate each time the message is received on broker and sync it with our speedometer. The Arduino car has a max speed that can be changed by changing the percentage of the speed and that's why the speedometer shows a speed between 0-100, representing the percentage of the speed of the car. Every time the speed buttons are pressed the speed changes increasing or decreasing with a value of 10.
 
 The below image illustrates our finish line sketch which is a dummy car that marks the end of our race.
 ![image](https://user-images.githubusercontent.com/91395562/170126869-a91ab1b3-bb4e-4707-a54a-48b71ee17966.png)
