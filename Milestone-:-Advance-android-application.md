@@ -1,5 +1,6 @@
 ## Description
 Improve the basic android application UX and add extra functionalities.
+
 Go to the Milestone:  [Advance android application](https://github.com/DIT113-V22/group-08/milestone/5)
 ***
 ### Functional requierements
