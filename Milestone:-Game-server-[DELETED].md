@@ -1,5 +1,6 @@
 ## Description
 The Server is responsible to store the player name with their respective scores and sort them in a leaderboard. 
+
 ***
 ### Functional requirements
 
