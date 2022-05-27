@@ -1,5 +1,7 @@
 ## Description
 Create a basic android application to control the car.
+
+Go to the Milestone:  [Basic android application](https://github.com/DIT113-V22/group-08/milestone/1)
 ***
 ### Fuctionial requirements
 * The app shall have a mainpage.
