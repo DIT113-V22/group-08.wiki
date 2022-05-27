@@ -5,7 +5,7 @@ Create a virtual device:
 * Step 4:  Pick "Phone" in "Category
 * Step 5:  Choose “Pixel 3 XL API 31” from the list
 * Step 6:  Click on "next"
-* Step 7:  Choose release "R" and download it
+* Step 7:  Choose release "S" and download it
 * Step 8:  Once the download is finished click "next"
 * Step 9:  Name the device
 * Step 10: Click on "finish"
