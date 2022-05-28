@@ -13,4 +13,5 @@
        +  [Emulator](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Emulator)
        +  [Game Server](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Game-server)
        +  [MQTT Communication](https://github.com/DIT113-V22/group-08/wiki/Milestone:-MQTT-communication)
+*   [Using IslandRush](https://github.com/DIT113-V22/group-08/wiki/Island-Rush)
 *   [Releases](https://github.com/DIT113-V22/group-08/releases)
