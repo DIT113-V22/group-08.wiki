@@ -15,4 +15,5 @@
        +  [MQTT Communication](https://github.com/DIT113-V22/group-08/wiki/Milestone:-MQTT-communication)
 *   [Using IslandRush](https://github.com/DIT113-V22/group-08/wiki/Island-Rush)
        +  [IslandRush SiteMap](https://github.com/DIT113-V22/group-08/wiki/IslandRush-Sitemap)
+       +  [User Manual](https://github.com/DIT113-V22/group-08/wiki/User-Manual)
 *   [Releases](https://github.com/DIT113-V22/group-08/releases)
