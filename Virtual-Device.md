@@ -3,7 +3,7 @@ Create a virtual device:
 * Step 2:  Click on Device Manager on the top-right corner 
 * Step 3:  Click on "Create Device"
 * Step 4:  Pick "Phone" in "Category
-* Step 5:  Choose “Nexus 6 API 31” from the list
+* Step 5:  Choose “Nexus 6 API 30” from the list
 * Step 6:  Click on "next"
 * Step 7:  Choose release "S" and download it
 * Step 8:  Once the download is finished click "next"
