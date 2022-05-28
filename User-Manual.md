@@ -77,8 +77,6 @@ Click on the Exit button to go back to the Main Screen.
 # Credits
 Finally, if you liked IslandRush, checkout our Development Team by clicking on "Credits" Button on main Screen.
 
-![image](https://user-images.githubusercontent.com/91395562/170828555-26211ed9-1a6b-4fca-8465-18702b4a11dd.png)
-
 Hope you have a great time playing IslandRush!
 
 
