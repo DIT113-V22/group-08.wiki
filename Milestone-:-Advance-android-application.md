@@ -21,6 +21,8 @@ Go to the Milestone:  [Advance android application](https://github.com/DIT113-V2
 
   Example Scenario : When the player uses the break and acceleration buttons, the speed of the car will change.
 * The application shall allow the user to check out development team for the app
+  
+  - May include creators of the app, supervisors and product owners.
 * The application shall allow the user to know what is the actual speed of the car.
 * The application shall allow the user to see the set up speed of the car. 
 * The application shall have a race timer.
