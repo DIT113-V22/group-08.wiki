@@ -1,5 +1,5 @@
 ## Description
-Create a basic android application to control the car.
+Create a basic android application to control the car. The aim of this milestone is to create a base for the further development of the android application. Ensuring that the basic functionalities are solid before moving forward with extra features. 
 
 Go to the Milestone:  [Basic android application](https://github.com/DIT113-V22/group-08/milestone/1)
 ***
