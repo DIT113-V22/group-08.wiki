@@ -1,5 +1,5 @@
 ## Description
-Modify the game environment to accommodate race conditions.
+Modify the game environment to accommodate race conditions. The aim of this milestone is to improve the user experience by further developing the game environment.
 
 Go to the Milestone:  [Emulator](https://github.com/DIT113-V22/group-08/milestone/4)
 ***
