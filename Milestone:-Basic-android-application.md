@@ -5,6 +5,7 @@ Go to the Milestone:  [Basic android application](https://github.com/DIT113-V22/
 ***
 ### Fuctionial requirements
 * The app shall have a mainpage.
+* The app shall provide Button animations
 * The app shall allow the user to move the car forward, backward and turn left and right.
 * The app shall allow the user to stop the car.
 * The app shall allow the user to enter a player name.
