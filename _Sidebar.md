@@ -13,7 +13,7 @@
        +  [Modding instructions](https://github.com/DIT113-V22/group-08/wiki/Modding-Instructions)
        +  [Create a Virtual Device](https://github.com/DIT113-V22/group-08/wiki/Virtual-Device)
 *   [System Architecture](https://github.com/DIT113-V22/group-08/wiki/System-Architecture)
-       +  [IslandRush Class Diagram](https://github.com/DIT113-V22/group-08/wiki/IslandRush-Class-Diagram)
+*   [IslandRush Class Diagram](https://github.com/DIT113-V22/group-08/wiki/IslandRush-Class-Diagram)
 *   [Using IslandRush](https://github.com/DIT113-V22/group-08/wiki/Island-Rush)
        +  [IslandRush SiteMap](https://github.com/DIT113-V22/group-08/wiki/IslandRush-Sitemap)
        +  [User Manual](https://github.com/DIT113-V22/group-08/wiki/User-Manual)
