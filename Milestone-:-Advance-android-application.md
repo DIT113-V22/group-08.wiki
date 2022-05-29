@@ -19,7 +19,9 @@ Go to the Milestone:  [Advance android application](https://github.com/DIT113-V2
 * The application shall allow the user to know what is the actual speed of the car.
 * The application shall allow the user to see the set up speed of the car. 
 * The application shall have a race timer.
+* The application shall allow the user to reset the time.
 * The app shall provide Button animations
+
   Example Scenario : When the player clicks on a button , the button zooms in and out.
 
 
