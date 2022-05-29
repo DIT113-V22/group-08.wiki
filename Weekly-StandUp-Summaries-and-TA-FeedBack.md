@@ -4,7 +4,7 @@
 * [Sprint 3](https://docs.google.com/presentation/d/1dr2aZzvoW2FeIdBZ8gc0Q6KJ4x80BiWkjiqBBsQlyv8/edit?usp=sharing)
 * Sprint 4 : Final Demo Video
 
-## Standup Summaries And TA FeedBack
+## Standup Summaries
 * Sprint 1 
   - [StandUp 1](https://docs.google.com/presentation/d/19P1HuzYrXRemJHY9qYOBBHGgwTe0mvcC-ZujEb9EAV0/edit?usp=sharing)
 * Sprint 2
