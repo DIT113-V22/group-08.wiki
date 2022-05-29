@@ -29,7 +29,9 @@
      * Have Labels added to issues in a consistent manner.
      * Add due dates for milestones.
      * Link issues to the appropriate pull requests.
-     * Add another column for closed pull requests and issues.
+     * Add another column for closed pull requests and issues in project board.
      * Update Project boards in a consistent manner.
+     * Decide with team members on whether to keep the video stream if it's causing lags
+     
 
 
