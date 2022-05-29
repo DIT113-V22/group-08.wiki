@@ -3,10 +3,11 @@ Improve the basic android application UX and add extra functionalities.
 
 Go to the Milestone:  [Advance android application](https://github.com/DIT113-V22/group-08/milestone/5)
 ***
-### Functional requierements
-* The app shall have a animation introduction. 
-* The app shall have a game Over animation when the player reaches the finish line.
+### Functional requirements
+* The application shall have a animation introduction. 
+* The application shall have a game Over animation when the player reaches the finish line.
 * The application shall allow the user to start the race.
+* The application shall allow the user to choose between Race and Explore mode.
 * The application shall allow the user to accelerate.
 * The application shall allow the user to quit the game. 
 * The application shall allow the user to check the rules of the game.
