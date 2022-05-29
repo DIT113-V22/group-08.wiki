@@ -4,6 +4,9 @@ Modify the game environment to accommodate race conditions.
 Go to the Milestone:  [Emulator](https://github.com/DIT113-V22/group-08/milestone/4)
 ***
 ### Functional requirements
-*  The emulator should have a start and a finish line for the race.
+
+*  The emulator can show the modified car.
+*  The emulator can change it's environment to an island.
+*  The emulator should have a finish line for the race.
 *  The finish line should be visible in all key moments, according to the game strategy.
 *  Any obstacles, slopes or environment artifacts of any kind should be correlated with the game strategy.
