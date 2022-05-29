@@ -16,6 +16,7 @@ Go to the Milestone:  [Advance android application](https://github.com/DIT113-V2
 * The application shall allow the user to view a video stream from the emulator.
 * The application shall allow the user to pause the game.
 * The apllication shall allow the user to change the speed of the car.
+* The application shall allow the user to check out development team for the app
 * The application shall allow the user to know what is the actual speed of the car.
 * The application shall allow the user to see the set up speed of the car. 
 * The application shall have a race timer.
