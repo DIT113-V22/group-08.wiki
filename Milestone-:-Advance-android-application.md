@@ -1,5 +1,6 @@
 ## Description
-Improve the basic android application UX and add extra functionalities.
+Improve the basic android application UI and add extra functionalities. 
+These functionalities will provide a better user interface and user experience through the app. 
 
 Go to the Milestone:  [Advance android application](https://github.com/DIT113-V22/group-08/milestone/5)
 ***
