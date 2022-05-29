@@ -1,5 +1,6 @@
 ## Description
 The Server is responsible to store the player name with their respective scores and sort them in a leaderboard. 
+These creates a competition feeling for the user.
 
 Go to the Milestone: [Database SetUp](https://github.com/DIT113-V22/group-08/milestone/3)
 ***
