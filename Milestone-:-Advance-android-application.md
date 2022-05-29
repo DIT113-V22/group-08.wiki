@@ -9,7 +9,7 @@ Go to the Milestone:  [Advance android application](https://github.com/DIT113-V2
 * The application shall allow the user to accelerate.
 * The application shall allow the user to quit the game. 
 * The application shall allow the user to check the rules of the game.
-* The application shall allow the user to check both leaderboards.
+* The application shall allow the user to check the leaderboards.
 * The application shall allow the user to choice between two different controlers (joystick and manual controll)
 * The application shall allow the user to view a video stream from the emulator.
 * The application shall allow the user to pause the game.
