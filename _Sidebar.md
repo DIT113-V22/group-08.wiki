@@ -3,7 +3,7 @@
        +  [Advanced Android Application](https://github.com/DIT113-V22/group-08/wiki/Milestone-:-Advance-android-application)
        +  [Basic Android Application](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Basic-android-application)
        +  [Emulator](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Emulator)
-       +  [Game Server](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Game-server)
+       +  [Database Setup](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Database-Setup)
        +  [MQTT Communication](https://github.com/DIT113-V22/group-08/wiki/Milestone:-MQTT-communication)
 *   [Weekly Summaries and TA FeedBacks](https://github.com/DIT113-V22/group-08/wiki/Weekly-StandUp-Summaries-and-TA-FeedBack)
 *   [Setup Guides](https://github.com/DIT113-V22/group-08/wiki/Setup-Guides)
