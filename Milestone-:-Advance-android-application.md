@@ -7,6 +7,7 @@ Go to the Milestone:  [Advance android application](https://github.com/DIT113-V2
 ### Functional requirements
 * The application shall have a animation intro on starting the app. 
 * The application shall have a game Over animation when the player reaches the finish line.
+
   -Example Scenario : The name of the player and their score will be shown with a congratulation message.
 * The application shall allow the user to start the race.
 * The application shall allow the user to choose between Race and Explore mode.
