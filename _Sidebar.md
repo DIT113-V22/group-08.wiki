@@ -5,7 +5,7 @@
        +  [Emulator](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Emulator)
        +  [Game Server](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Game-server)
        +  [MQTT Communication](https://github.com/DIT113-V22/group-08/wiki/Milestone:-MQTT-communication)
-*   [Weekly-StandUp Summaries and TA FeedBacks](https://github.com/DIT113-V22/group-08/wiki/Weekly-StandUp-Summaries-and-TA-FeedBack)
+*   [Weekly Summaries and TA FeedBacks](https://github.com/DIT113-V22/group-08/wiki/Weekly-StandUp-Summaries-and-TA-FeedBack)
 *   [Setup Guides](https://github.com/DIT113-V22/group-08/wiki/Setup-Guides)
        +  [MacOS setup instructions](https://github.com/DIT113-V22/group-08/wiki/MacOS-setup-instructions)
        +  [Windows setup instructions](https://github.com/DIT113-V22/group-08/wiki/Windows)
