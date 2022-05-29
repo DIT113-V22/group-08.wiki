@@ -12,3 +12,5 @@ Go to the Milestone:  [Emulator](https://github.com/DIT113-V22/group-08/mileston
 *  The finish line should be able to detect the race car and send a signal to the app.
 *  The finish line should be visible in all key moments, according to the game strategy.
 *  Any obstacles, slopes or environment artifacts of any kind should be correlated with the game strategy.
+*  The emulator shall have another version of the Island Mod for the explore mode.
+   - The explore mode should have interactive and cool places to check out. E.g- Helicopters , Mysterious caves
