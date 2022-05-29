@@ -1,5 +1,6 @@
 ## Description
-Establish a connectionn between the system components
+Establish a connectionn between the system components. 
+Enabling the communication between the android application and the SMCE emulator so the the user can control the car from the application. 
 
 Go to the Milestone:  [MQTT communication](https://github.com/DIT113-V22/group-08/milestone/2)
 ***
