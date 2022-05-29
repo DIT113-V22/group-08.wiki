@@ -6,11 +6,13 @@ Go to the Milestone: [Database SetUp](https://github.com/DIT113-V22/group-08/mil
 ### Functional requirements
 
 
-* The server shall store the player name.
-* The server shall store the time taken for the race.
-* The server shall sort the data stored according to the least time taken.
-* The server should allow stored data to be retrieved by the app.
-* The server should be capable of deleting,updating and inserting stored data.
+* The database shall store the player name.
+  - The storage can be cloud-based or Local using Json Or Sql tables.
+* The database shall store the time taken for the race.
+* The database shall sort the data stored according to the least time taken.
+* The database should allow stored data to be retrieved by the app.
+  - The stored data needs to be retrieved,for example, to show the players on the leaderboard.
+* The database should be capable of CRUD operations.
 
 ### Non-Functional requirements
 * The server should ensure the accuracy of sorting the stored data, at least in 90% of the time. 
