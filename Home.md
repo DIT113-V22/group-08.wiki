@@ -7,12 +7,13 @@ This is Group 8 Homepage. To see our README file go to [README](https://github.c
 Link to our [Project Idea](https://docs.google.com/presentation/d/1CipTuqQSm0O7h9BK6vF1SeT3XPzQ10QOBzzTbD8f1eI/edit?usp=sharing) presentation.
 ***
 ## Project Members
+* Nicole Quinstedt
 * Andreea Lavinia Fulger
 * Danesh Mohammadi
 * Faisal Sayed
 * Safa Youssef
 * Sergey Balan
-* Nicole Quinstedt
+
 
 Link to our [Team Presentation](https://docs.google.com/presentation/d/1t6FEzR3nM8TVmaEJozUA1atMJ3_apIqHohh2yXqqDC8/edit?usp=sharing).
 ## Project MILESTONES
