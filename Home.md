@@ -19,6 +19,6 @@ Link to our [Team Presentation](https://docs.google.com/presentation/d/1t6FEzR3n
 ## Project MILESTONES
 * [Basic android application](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Basic-android-application)
 * [Emulator modificaiton](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Emulator)
-* [Game server](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Game-server)
+* [Database Setup](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Game-server)
 * [MQTT communication](https://github.com/DIT113-V22/group-08/wiki/Milestone:-MQTT-communication)
 * [Advance android application](https://github.com/DIT113-V22/group-08/wiki/Milestone-:-Advance-android-application)
