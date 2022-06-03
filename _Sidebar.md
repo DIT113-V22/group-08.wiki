@@ -1,5 +1,5 @@
 *   [Home](https://github.com/DIT113-V22/group-08/wiki)
-*   [Milestones](https://github.com/DIT113-V22/group-08/wiki#milestones)
+*   [Milestones](https://github.com/DIT113-V22/group-08/wiki#project-milestones)
        +  [Advanced Android Application](https://github.com/DIT113-V22/group-08/wiki/Milestone-:-Advance-android-application)
        +  [Basic Android Application](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Basic-android-application)
        +  [Emulator](https://github.com/DIT113-V22/group-08/wiki/Milestone:-Emulator)
