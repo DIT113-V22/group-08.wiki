@@ -9,7 +9,7 @@ Link to our [Project Idea](https://docs.google.com/presentation/d/1CipTuqQSm0O7h
 ## Project Members
 * Nicole Quinstedt
 * Andreea Lavinia Fulger
-* Faisal Sayed
+* Saif Sayed
 * Safa Youssef
 * Danesh Mohammadi
 * Sergey Balan
